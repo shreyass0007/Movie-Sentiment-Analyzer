@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Data
+data/
+
+# Environment Variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Models (Optional: Comment out if you WANT to version control your models)
+# models/

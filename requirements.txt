@@ -1,0 +1,6 @@
+tensorflow
+pandas
+numpy
+flask
+scikit-learn
+gunicorn
